@@ -34,7 +34,7 @@ sudo docker build -t pfbot
 # Bot config 
 The bot's config file is stored outside the container , in a mounted folder. 
 Create a folder someware in your system, and place in this folder the [config.py](https://github.com/finos2/TR069-Bot/blob/main/PfsenseBot/config.py) file , while making the apropriate changes. 
-The `HOST`,`KEY`&`SECRET` Values refer to the connection to the pfsense FlauxAPI, and will be covered to another wiki page. 
+The `HOST`,`KEY`&`SECRET` Values refer to the connection to the pfsense FlauxAPI, its setup is covered [here](https://github.com/finos2/TR069-Bot/wiki/PFsense-FlauxAPI-Install-guide)
 
 the `BOT_TOKEN`,`ADMIN_ID`&`CHANNEL_ID` refer to the connection to discord. 
 * You get the Bot token when creating the Bot on discords developer portal , how to do this tis beyond the scope of the guide. 
