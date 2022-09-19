@@ -1,4 +1,6 @@
-## Flaux API for PFsense. Install Guide. 
+## Flaux API for PFsense. 
+
+# Install Guide. 
 
 > Pfsense does not have a out of the box API. Our scripts require a API.
 
