@@ -1,7 +1,7 @@
 **PFsenseBot Installation instructions** 
 To deploy the PFsensebot (short: pfbot) we sugest using docker.
 
-# preperation for DockerImage creation
+# preparation for DockerImage creation
 You need to make a dir in your folder of choice (for example your home folder) 
 ```
 mkdir pfsensebot
