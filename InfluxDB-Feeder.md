@@ -63,7 +63,7 @@ More info about the bucket creation prosses [here](https://docs.influxdata.com/i
 
 # Step 3: Obtain API key 
 
-> For ease of setup we will create an all-access token . if you want a token specific for the bucket created at `#Step 2 `, its beyond the scope of this guide and you should consult the official documentation . 
+> For ease of setup we will create an all-access token . if you want a token specific for the bucket created at [Step 2](#step-2-create-a-bucket-named-modem), its beyond the scope of this guide and you should consult the official documentation . 
 
 1. From the `API Tokens` management page, click the  `GENERATE API TOKEN button`.
 
@@ -72,3 +72,7 @@ More info about the bucket creation prosses [here](https://docs.influxdata.com/i
 2. Copy the token , and store it to a safe place. 
 
 You wont be able to view it again and you will have to re-create it should you lose it ... 
+
+You should now have the values :
+The organisation , Set at [Step 1](#step-1-install--setup-influxdbv2-on-docker). 
+`Token` , created on [Step 3](#step-3-obtain-api-key). A Bucket  created on [Step 2](#step-2-create-a-bucket-named-modem) and its name. 
