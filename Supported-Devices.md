@@ -1,6 +1,9 @@
 |A/A|Model|Supported functions|Image|
 |-|-|-|-|
-|1|Technicolor|`connect()`,`disconnect()`,`getStats()`,`updateStats()`,`updateLineState()`,`reboot()`,</br>`disconnectLine()`,`connectLine()`,`showStats()`|![TG789](/IMG/tg789vacV2.png)![TG789](/IMG/DGA4132.png)|
-|2|
-|3|
-|4|
+|1|Technicolor* </br> TG789VAC_V2 </br> DGA4132|`getStats()`,`reboot()`,`disconnectLine()`,`connectLine()`|<img src="https://github.com/finos2/TR069-Bot/blob/main/IMG/tg789vacV2.png?raw=true" width="100" height="100"><img src="https://github.com/finos2/TR069-Bot/blob/main/IMG/DGA4132.png?raw=true" width="100" height="50">|
+|2|OpenWRT|WIP|<img src="https://github.com/finos2/TR069-Bot/blob/main/IMG/openwrt.png?raw=true" width="110" height="50">|
+|3|ZTE H1600| `getStats()`|<img src="https://github.com/finos2/TR069-Bot/blob/main/IMG/ZTE_H1600.png?raw=true" width="150" height="200">|
+|4|ZTE H267a| `getStats()`|<img src="https://github.com/finos2/TR069-Bot/blob/main/IMG/ZTE_H267A.png?raw=true" width="154" height="200">|
+
+
+> \* Possibly more , if not all the technicolor CPE out in the wild , are supported . We tested only on what we had available and could confirm 100% compatibility 
