@@ -3,8 +3,7 @@ Welcome to the TR069-Bot wiki!
 # Project description 
 Discord bot for remote management and statistics collection bot for discord, Technicolor modems and PfSense. 
 * The idea behind the `modemBot` bot is "to have an eye" on the xDSL line itself, Get notified if the line goes down, gets synced back up, its Stats, Its errors while you are away from the modem . This is accomplished by having a 2nd way to get to the internet, for me it was a simple ADSL line used only as a simple phone line that happened to carry internet. A 4g cellular connection for example is suitable.
-* `pfsenseBot`'s main duty is to inform about the wan IP of the firewall, Usefull when the DDNS fails. 
-* Discord messaging works via `NextCord`
+* `pfsenseBot`'s main duty is to inform about the wan IP of the firewall, Usefull when the DDNS fails.
 
 # Feature set 
 ## ModemBot: 
